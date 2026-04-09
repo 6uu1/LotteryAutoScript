@@ -1,0 +1,7 @@
+本地运行版本，基于最新 upstream/main (v2.10.2)。包含完整源码，可直接本地运行。
+
+使用方法：
+1. 解压下载的 zip 文件
+2. 将 env.example.js 重命名为 env.js
+3. 在 env.js 中填写 COOKIE 和推送参数
+4. 运行: npm i && npm run start

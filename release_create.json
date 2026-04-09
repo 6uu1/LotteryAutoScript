@@ -1,0 +1,8 @@
+{
+  "tag_name": "v2.10.2-local-run",
+  "target_commitish": "local-run",
+  "name": "v2.10.2 本地运行版",
+  "body": "本地运行版本，基于最新 upstream/main (v2.10.2)。包含完整源码，可直接本地运行。\n\n使用方法：\n1. 解压下载的 zip 文件\n2. 将 env.example.js 重命名为 env.js\n3. 在 env.js 中填写 COOKIE 和推送参数\n4. 运行: npm i && npm run start",
+  "draft": false,
+  "prerelease": false
+}
